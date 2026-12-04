@@ -1,0 +1,38 @@
+name: Публикация перечней ПО
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Публикация на GitHub Pages
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Получить файлы репозитория
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Настроить GitHub Pages
+        uses: actions/configure-pages@v6.0.0
+      - name: Загрузить файлы сайта
+        uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: docs
+      - name: Опубликовать сайт
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1

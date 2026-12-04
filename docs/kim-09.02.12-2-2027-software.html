@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Перечень ПО · КИМ 09.02.12-2-2027</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172335;
+      --muted: #46586a;
+      --line: #cbd5df;
+      --accent: #214f70;
+      --surface: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #eef2f6;
+      font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 48px 32px 56px;
+      background: var(--surface);
+      min-height: 100vh;
+    }
+
+    header { margin-bottom: 30px; }
+
+    .program {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(1.7rem, 3.2vw, 2.45rem);
+      line-height: 1.15;
+    }
+
+    .exam { margin: 9px 0 0; color: var(--muted); }
+
+    .conditions {
+      margin: 20px 0 0;
+      padding: 12px 16px;
+      border-left: 4px solid var(--accent);
+      background: #edf5fa;
+    }
+
+    .conditions p { margin: 0; }
+    .conditions p + p { margin-top: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--line);
+      table-layout: fixed;
+    }
+
+    caption {
+      padding: 0 0 10px;
+      text-align: left;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .number { width: 3.25rem; }
+    .purpose { width: 31%; }
+
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      overflow-wrap: anywhere;
+    }
+
+    thead th { color: #fff; background: #244962; }
+    thead th:first-child, .item td:first-child { text-align: center; }
+
+    .category th {
+      padding-top: 8px;
+      padding-bottom: 8px;
+      color: #244962;
+      background: #eaf1f6;
+    }
+
+    .item th { font-weight: 650; }
+    .item td p { margin: 0; }
+    .item td p + p { margin-top: 6px; }
+
+    code {
+      color: #23384d;
+      font-size: 0.92em;
+      overflow-wrap: anywhere;
+    }
+
+    a { color: #155481; text-underline-offset: 0.15em; }
+
+
+    @media (max-width: 600px) {
+      main { padding: 26px 12px 36px; }
+      table { font-size: 0.9rem; }
+      .number { width: 2rem; }
+      .purpose { width: 34%; }
+      th, td { padding: 8px 6px; }
+    }
+
+    @media print {
+      @page { size: A4; margin: 12mm; }
+
+      body { background: #fff; font-size: 10pt; line-height: 1.3; }
+      main { padding: 0; max-width: none; min-height: 0; }
+      header { margin-bottom: 13px; }
+      .exam + .exam { margin-top: 4px; }
+      .item td p + p { margin-top: 4px; }
+      caption { padding-bottom: 7px; }
+      footer { break-inside: avoid; }
+      h1 { font-size: 19pt; }
+      thead { display: table-header-group; }
+      tr { break-inside: avoid; }
+      .category { break-after: avoid; }
+      th, td { padding: 4px 8px; }
+      .category th { padding-block: 5px; }
+      thead th { color: var(--ink); background: #dce8f0; }
+      .category th { color: var(--ink); background: #eaf1f6; }
+      table { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="program">09.02.12 «Техническая эксплуатация и сопровождение информационных систем»</p>
+      <h1>Специалист по технической эксплуатации и сопровождению информационных систем (Аналитик данных)</h1>
+      <p class="exam">КИМ 09.02.12-2-2027 · ГИА ДЭ базового уровня</p>
+      <p class="exam"><a href="https://bom.firpo.ru/Public/6237">Карточка ИРПО</a> · <a href="https://bom.firpo.ru/file/public/177802/%D0%9A%D0%98%D0%9C%2009.02.12-2-2027%20%D0%A2%D0%BE%D0%BC%201.pdf">Спецификация КИМ, том 1</a></p>
+    </header>
+
+    <table>
+      <caption>Перечень программного обеспечения</caption>
+      <colgroup><col class="number"><col class="purpose"><col></colgroup>
+      <thead>
+        <tr><th scope="col">№</th><th scope="col">Назначение ПО</th><th scope="col">Предлагаемые программы и компоненты</th></tr>
+      </thead>
+      <tbody aria-labelledby="workstation">
+        <tr class="category"><th id="workstation" colspan="3" scope="rowgroup">Рабочее место</th></tr>
+        <tr class="item"><td>1</td><th scope="row">Операционная система</th><td>Windows 11 Pro.</td></tr>
+        <tr class="item"><td>2</td><th scope="row">Браузер и просмотр PDF</th><td>Microsoft Edge со встроенным просмотрщиком PDF.</td></tr>
+        <tr class="item"><td>3</td><th scope="row">Архивация</th><td>7-Zip.</td></tr>
+        <tr class="item"><td>4</td><th scope="row">Офисная работа</th><td>Microsoft Office — Word и Excel для отчёта, тест-кейсов и исходных таблиц.</td></tr>
+        <tr class="item"><td>5</td><th scope="row">Моделирование данных</th><td>Microsoft Visio Professional и draw.io Desktop для ER-диаграмм.</td></tr>
+        <tr class="item"><td>6</td><th scope="row">Текстовый редактор</th><td>Visual Studio Code для Markdown, конфигураций и SQL.</td></tr>
+      </tbody>
+      <tbody aria-labelledby="development">
+        <tr class="category"><th id="development" colspan="3" scope="rowgroup">Информационная система и проверка</th></tr>
+        <tr class="item"><td>7</td><th scope="row">Среда разработки и библиотеки</th><td>Visual Studio Code с расширением Python, Python 3, Tkinter, Psycopg и pytest.</td></tr>
+        <tr class="item"><td>8</td><th scope="row">СУБД</th><td>PostgreSQL.</td></tr>
+        <tr class="item"><td>9</td><th scope="row">Управление инфраструктурой SQL</th><td>pgAdmin 4 и DBeaver Community.</td></tr>
+        <tr class="item"><td>10</td><th scope="row">API и веб-данные</th><td>Bruno Desktop для HTTP-запросов и Python requests для программной обработки веб-данных.</td></tr>
+      </tbody>
+      <tbody aria-labelledby="analytics">
+        <tr class="category"><th id="analytics" colspan="3" scope="rowgroup">Анализ данных и BI</th></tr>
+        <tr class="item"><td>11</td><th scope="row">Ноутбуки и загрузка данных</th><td>JupyterLab, pandas, NumPy и openpyxl для CSV, Excel и JSON.</td></tr>
+        <tr class="item"><td>12</td><th scope="row">ETL и подготовка данных</th><td>pandas и Power Query для очистки, преобразований и загрузки датасетов.</td></tr>
+        <tr class="item"><td>13</td><th scope="row">Графики и тепловые карты</th><td>Matplotlib и seaborn.</td></tr>
+        <tr class="item"><td>14</td><th scope="row">BI и интерактивные отчёты</th><td>Power BI Desktop. Power Query для подготовки данных, DAX для мер, роли RLS и экспорт отчёта в PDF.</td></tr>
+        <tr class="item"><td>15</td><th scope="row">Среда обработки больших данных</th><td>Apache Spark в локальном режиме, PySpark и OpenJDK 17.</td></tr>
+      </tbody>
+      <tbody aria-labelledby="platform">
+        <tr class="category"><th id="platform" colspan="3" scope="rowgroup">Сервер и сдача работы</th></tr>
+        <tr class="item"><td>16</td><th scope="row">Виртуализация и серверная ОС</th><td>Hyper-V и Ubuntu Server LTS.</td></tr>
+        <tr class="item"><td>17</td><th scope="row">Контейнеризация и управление окружением</th><td>Docker Engine и Docker Compose.</td></tr>
+        <tr class="item"><td>18</td><th scope="row">Резервное копирование</th><td>Restic для файлов. pg_dump и pg_restore для PostgreSQL.</td></tr>
+        <tr class="item"><td>19</td><th scope="row">Контроль версий</th><td>Git for Windows и локальный GitLab Self-Managed.</td></tr>
+      </tbody>
+    </table>
+    <p class="exam"><a href="https://learn.microsoft.com/power-bi/collaborate-share/end-user-pdf?tabs=powerbi-desktop">Экспорт отчётов Power BI в PDF</a> · <a href="https://spark.apache.org/docs/latest/api/python/getting_started/install.html">Требования PySpark</a></p>
+  </main>
+</body>
+</html>
+

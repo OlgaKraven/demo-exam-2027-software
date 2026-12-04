@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Перечень ПО · КИМ 09.02.09-2-2027</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172335;
+      --muted: #46586a;
+      --line: #cbd5df;
+      --accent: #214f70;
+      --surface: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #eef2f6;
+      font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 48px 32px 56px;
+      background: var(--surface);
+      min-height: 100vh;
+    }
+
+    header { margin-bottom: 30px; }
+
+    .program {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(1.7rem, 3.2vw, 2.45rem);
+      line-height: 1.15;
+    }
+
+    .exam { margin: 9px 0 0; color: var(--muted); }
+
+    .conditions {
+      margin: 20px 0 0;
+      padding: 12px 16px;
+      border-left: 4px solid var(--accent);
+      background: #edf5fa;
+    }
+
+    .conditions p { margin: 0; }
+    .conditions p + p { margin-top: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--line);
+      table-layout: fixed;
+    }
+
+    caption {
+      padding: 0 0 10px;
+      text-align: left;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .number { width: 3.25rem; }
+    .purpose { width: 31%; }
+
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      overflow-wrap: anywhere;
+    }
+
+    thead th { color: #fff; background: #244962; }
+    thead th:first-child, .item td:first-child { text-align: center; }
+
+    .category th {
+      padding-top: 8px;
+      padding-bottom: 8px;
+      color: #244962;
+      background: #eaf1f6;
+    }
+
+    .item th { font-weight: 650; }
+    .item td p { margin: 0; }
+    .item td p + p { margin-top: 6px; }
+
+    code {
+      color: #23384d;
+      font-size: 0.92em;
+      overflow-wrap: anywhere;
+    }
+
+    a { color: #155481; text-underline-offset: 0.15em; }
+
+
+    @media (max-width: 600px) {
+      main { padding: 26px 12px 36px; }
+      table { font-size: 0.9rem; }
+      .number { width: 2rem; }
+      .purpose { width: 34%; }
+      th, td { padding: 8px 6px; }
+    }
+
+    @media print {
+      @page { size: A4; margin: 12mm; }
+
+      body { background: #fff; font-size: 10pt; line-height: 1.3; }
+      main { padding: 0; max-width: none; min-height: 0; }
+      header { margin-bottom: 13px; }
+      .exam + .exam { margin-top: 4px; }
+      .item td p + p { margin-top: 4px; }
+      caption { padding-bottom: 7px; }
+      footer { break-inside: avoid; }
+      h1 { font-size: 19pt; }
+      thead { display: table-header-group; }
+      tr { break-inside: avoid; }
+      .category { break-after: avoid; }
+      th, td { padding: 4px 8px; }
+      .category th { padding-block: 5px; }
+      thead th { color: var(--ink); background: #dce8f0; }
+      .category th { color: var(--ink); background: #eaf1f6; }
+      table { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="program">09.02.09 «Веб-разработка»</p>
+      <h1>Разработчик веб-приложений (Разработка веб-приложений на стороне сервера)</h1>
+      <p class="exam">КИМ 09.02.09-2-2027 · ГИА ДЭ базового уровня</p>
+      <p class="exam"><a href="https://bom.firpo.ru/Public/6078">Карточка ИРПО</a> · <a href="https://bom.firpo.ru/file/public/177781/%D0%9A%D0%98%D0%9C%2009.02.09-2-2027%20%D0%A2%D0%BE%D0%BC%201.pdf">Спецификация КИМ, том 1</a></p>
+    </header>
+
+    <table>
+      <caption>Перечень программного обеспечения</caption>
+      <colgroup><col class="number"><col class="purpose"><col></colgroup>
+      <thead>
+        <tr><th scope="col">№</th><th scope="col">Назначение ПО</th><th scope="col">Предлагаемые программы и компоненты</th></tr>
+      </thead>
+      <tbody aria-labelledby="workstation">
+        <tr class="category"><th id="workstation" colspan="3" scope="rowgroup">Рабочее место и подключение</th></tr>
+        <tr class="item"><td>1</td><th scope="row">Операционная система</th><td>Windows 11 Pro.</td></tr>
+        <tr class="item"><td>2</td><th scope="row">Офисный пакет</th><td>Microsoft Office — Word, Excel и PowerPoint.</td></tr>
+        <tr class="item"><td>3</td><th scope="row">Веб-браузер</th><td>Яндекс Браузер и Microsoft Edge для проверки страниц и форм.</td></tr>
+        <tr class="item"><td>4</td><th scope="row">Архивация</th><td>7-Zip.</td></tr>
+        <tr class="item"><td>5</td><th scope="row">Удалённая работа с файлами</th><td>WinSCP и FileZilla Client для передачи файлов на площадку.</td></tr>
+        <tr class="item"><td>6</td><th scope="row">Автономная документация</th><td>Zeal с загруженными справочниками по PHP, SQL, HTML, CSS и JavaScript.</td></tr>
+      </tbody>
+      <tbody aria-labelledby="project">
+        <tr class="category"><th id="project" colspan="3" scope="rowgroup">Диаграммы, прототипы и исходный код</th></tr>
+        <tr class="item"><td>7</td><th scope="row">Диаграммы UML</th><td>Microsoft Visio Professional и draw.io Desktop для диаграмм вариантов использования и классов.</td></tr>
+        <tr class="item"><td>8</td><th scope="row">Прототипирование</th><td>draw.io Desktop для макетов. Visual Studio Code и браузер для интерактивных HTML-прототипов.</td></tr>
+        <tr class="item"><td>9</td><th scope="row">IDE и текстовый редактор</th><td>Visual Studio Code с терминалом, отладкой и подсветкой PHP, HTML, CSS, JavaScript и SQL.</td></tr>
+        <tr class="item"><td>10</td><th scope="row">Расширения редактора</th><td>PHP Intelephense, PHP Debug и Prettier.</td></tr>
+        <tr class="item"><td>11</td><th scope="row">Графический редактор</th><td>GIMP для фотографий номеров и графики интерфейса.</td></tr>
+      </tbody>
+      <tbody aria-labelledby="server">
+        <tr class="category"><th id="server" colspan="3" scope="rowgroup">Серверная часть и сдача проекта</th></tr>
+        <tr class="item"><td>12</td><th scope="row">Язык и фреймворк серверной разработки</th><td>PHP 8.x, PDO_MYSQL и mbstring. Composer и Laravel для проекта на фреймворке.</td></tr>
+        <tr class="item"><td>13</td><th scope="row">Локальный веб-сервер</th><td>XAMPP с Apache, PHP, MariaDB и phpMyAdmin.</td></tr>
+        <tr class="item"><td>14</td><th scope="row">СУБД и SQL-клиенты</th><td>MariaDB, phpMyAdmin и DBeaver Community.</td></tr>
+        <tr class="item"><td>15</td><th scope="row">Библиотеки предоставленного шаблона</th><td>Bootstrap 5.3.2, jQuery 3.7.1 Slim, Inputmask и локальные шрифты Golos Text.</td></tr>
+        <tr class="item"><td>16</td><th scope="row">Контроль версий</th><td>Git for Windows и локальный GitLab Self-Managed.</td></tr>
+      </tbody>
+    </table>
+    <p class="exam"><a href="https://www.php.net/manual/en/ref.pdo-mysql.php">PHP и PDO_MYSQL</a></p>
+  </main>
+</body>
+</html>
+

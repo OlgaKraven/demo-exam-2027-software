@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Перечень ПО · КИМ 09.02.07-3-2027</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172335;
+      --muted: #46586a;
+      --line: #cbd5df;
+      --accent: #214f70;
+      --surface: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #eef2f6;
+      font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 48px 32px 56px;
+      background: var(--surface);
+      min-height: 100vh;
+    }
+
+    header { margin-bottom: 30px; }
+
+    .program {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(1.7rem, 3.2vw, 2.45rem);
+      line-height: 1.15;
+    }
+
+    .exam { margin: 9px 0 0; color: var(--muted); }
+
+    .conditions {
+      margin: 20px 0 0;
+      padding: 12px 16px;
+      border-left: 4px solid var(--accent);
+      background: #edf5fa;
+    }
+
+    .conditions p { margin: 0; }
+    .conditions p + p { margin-top: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--line);
+      table-layout: fixed;
+    }
+
+    caption {
+      padding: 0 0 10px;
+      text-align: left;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .number { width: 3.25rem; }
+    .purpose { width: 31%; }
+
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      overflow-wrap: anywhere;
+    }
+
+    thead th { color: #fff; background: #244962; }
+    thead th:first-child, .item td:first-child { text-align: center; }
+
+    .category th {
+      padding-top: 8px;
+      padding-bottom: 8px;
+      color: #244962;
+      background: #eaf1f6;
+    }
+
+    .item th { font-weight: 650; }
+    .item td p { margin: 0; }
+    .item td p + p { margin-top: 6px; }
+
+    code {
+      color: #23384d;
+      font-size: 0.92em;
+      overflow-wrap: anywhere;
+    }
+
+    a { color: #155481; text-underline-offset: 0.15em; }
+
+
+    @media (max-width: 600px) {
+      main { padding: 26px 12px 36px; }
+      table { font-size: 0.9rem; }
+      .number { width: 2rem; }
+      .purpose { width: 34%; }
+      th, td { padding: 8px 6px; }
+    }
+
+    @media print {
+      @page { margin: 14mm; }
+
+      body { background: #fff; font-size: 10pt; }
+      main { padding: 0; max-width: none; }
+      header { margin-bottom: 16px; }
+      h1 { font-size: 19pt; }
+      thead { display: table-header-group; }
+      tr { break-inside: avoid; }
+      .category { break-after: avoid; }
+      th, td { padding: 5px 8px; }
+      thead th, .category th { color: var(--ink); background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="program">09.02.07 «Информационные системы и программирование»</p>
+      <h1>Разработчик веб и мультимедийных приложений</h1>
+      <p class="exam">КИМ 09.02.07-3-2027 · ГИА ДЭ базового уровня</p>
+      <div class="conditions">
+        <p>ПО требуется для удалённых рабочих столов и для рабочих мест в кабинетах. Для проведения демонстрационного экзамена заявлен <strong>кабинет № 817</strong>.</p>
+        <p><strong>Работа без доступа к интернету.</strong> Общий сервер используется для базы данных, серверной части приложения, хранения и проверки работ и индивидуальных Git-репозиториев.</p>
+        <p>Офлайн-справочник готовится для рабочих мест. Медиафайлы и подготовленные зависимости размещаются в общей папке сервера, доступной участникам для чтения.</p>
+      </div>
+    </header>
+
+    <table>
+      <caption>Перечень программного обеспечения</caption>
+      <colgroup><col class="number"><col class="purpose"><col></colgroup>
+      <thead>
+        <tr><th scope="col">№</th><th scope="col">Назначение ПО</th><th scope="col">Предлагаемые программы и компоненты</th></tr>
+      </thead>
+      <tbody aria-labelledby="connection">
+        <tr class="category"><th id="connection" colspan="3" scope="rowgroup">Рабочее место и подключение к серверу</th></tr>
+        <tr class="item"><td>1</td><th scope="row">Графическая многозадачная операционная система</th><td><strong>Windows 11 Pro</strong>.</td></tr>
+        <tr class="item"><td>2</td><th scope="row">FTP-менеджер</th><td><strong>WinSCP и FileZilla Client</strong> для передачи файлов на общий сервер по FTP и SFTP.</td></tr>
+        <tr class="item"><td>3</td><th scope="row">ПО общего сервера с поддержкой MySQL, PHP, SSH, SFTP, FTP и Python</th><td><p><strong>Ubuntu Server LTS</strong> — серверная ОС. <strong>Nginx и PHP-FPM</strong> — запуск PHP-приложений и раздача веб-ресурсов. <strong>PDO_MYSQL</strong> — подключение PHP к MySQL. <strong>Python 3 и Uvicorn</strong> — запуск Python-приложений.</p><p><strong>MySQL Community Server</strong> — СУБД. <strong>OpenSSH Server</strong> — SSH и SFTP. <strong>vsftpd</strong> — FTP.</p></td></tr>
+        <tr class="item"><td>4</td><th scope="row">Веб-среда Windows</th><td><strong>XAMPP 8.2.12</strong> с Apache, PHP 8.2, MariaDB и phpMyAdmin. Расширения PHP — <strong><code>pdo_mysql</code> и <code>mbstring</code></strong>.</td></tr>
+        <tr class="item"><td>5</td><th scope="row">SSH-клиент</th><td><strong>OpenSSH Client для Windows</strong> для подключения к серверу через Windows Terminal. <a href="https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse">Документация Microsoft</a></td></tr>
+        <tr class="item"><td>6</td><th scope="row">Автономный справочник по технологиям</th><td><strong>Zeal</strong> с заранее загруженной документацией по HTML, CSS, JavaScript, PHP, Python и MySQL. <a href="https://zealdocs.org/usage.html">Документация Zeal</a></td></tr>
+        <tr class="item"><td>7</td><th scope="row">Веб-браузеры</th><td><strong>Microsoft Edge и Google Chrome</strong>. Инструменты разработчика — для отладки и проверки страниц при размере экрана <strong>390 × 844 px</strong>.</td></tr>
+        <tr class="item"><td>8</td><th scope="row">Разработка, тестирование и документирование API</th><td><strong>Bruno Desktop</strong> для запросов и тестовых коллекций. <strong>OpenAPI и Swagger UI</strong> для документирования и публикации справки по API на локальном сервере. <a href="https://docs.usebruno.com/">Bruno</a> · <a href="https://swagger.io/docs/open-source-tools/swagger-ui/usage/installation/">Swagger UI</a></td></tr>
+        <tr class="item"><td>9</td><th scope="row">Среда выполнения JavaScript</th><td><strong>Node.js LTS и npm</strong> для запуска инструментов разработки и сборки веб-приложения.</td></tr>
+        <tr class="item"><td>10</td><th scope="row">Офисный пакет</th><td><strong>Microsoft Office — Word и Excel</strong> для работы с текстовыми документами и таблицами.</td></tr>
+      </tbody>
+      <tbody aria-labelledby="design">
+        <tr class="category"><th id="design" colspan="3" scope="rowgroup">Графика и прототипы</th></tr>
+        <tr class="item"><td>11</td><th scope="row">Растровый графический редактор</th><td><strong>GIMP</strong> для обработки, изменения размеров и оптимизации предоставленных изображений.</td></tr>
+        <tr class="item"><td>12</td><th scope="row">Инструмент для прототипов и эскизов</th><td><strong>draw.io Desktop</strong> для эскизов страниц, форм и мобильных экранов. <a href="https://www.drawio.com/docs/tutorials/mockups-in-jira/">Библиотеки элементов интерфейса</a></td></tr>
+        <tr class="item"><td>13</td><th scope="row">Векторный графический редактор</th><td><strong>Inkscape</strong> для создания и редактирования иконок и графики в SVG.</td></tr>
+      </tbody>
+      <tbody aria-labelledby="development">
+        <tr class="category"><th id="development" colspan="3" scope="rowgroup">Среды разработки, расширения и фреймворки</th></tr>
+        <tr class="item"><td>14</td><th scope="row">Интегрированная среда разработки на Python</th><td><strong>PyCharm, Python 3.12 x64 для Windows и Python Launcher</strong>. <strong>pip и venv</strong> для установки пакетов и создания среды. <a href="https://www.jetbrains.com/pycharm/download/?section=windows">Документация PyCharm</a></td></tr>
+        <tr class="item"><td>15</td><th scope="row">Текстовый редактор с подсветкой синтаксиса и поддержкой расширений</th><td><strong>Visual Studio Code</strong> для текстовых файлов, JSON, Markdown и файлов конфигурации.</td></tr>
+        <tr class="item"><td>16</td><th scope="row">Редактор кода для кроссплатформенной веб-разработки</th><td><strong>Visual Studio Code</strong> с терминалом и средствами работы с Git для клиентского и серверного кода.</td></tr>
+        <tr class="item"><td>17</td><th scope="row">Среда разработки на JavaScript, CSS и HTML</th><td><strong>Visual Studio Code</strong> со встроенной поддержкой HTML, CSS и JavaScript, отладчиком и расширениями для веб-разработки.</td></tr>
+        <tr class="item"><td>18</td><th scope="row">Набор расширений для веб-разработки</th><td><strong>ESLint, Prettier, PHP Intelephense, Python и Python Debugger</strong> для Visual Studio Code. Пакеты <code>.vsix</code> подготавливаются заранее. <a href="https://code.visualstudio.com/docs/configure/extensions/extension-marketplace#_install-from-a-vsix">Установка расширений из VSIX</a></td></tr>
+        <tr class="item"><td>19</td><th scope="row">Набор фреймворков и инструментов сборки</th><td><strong>Bootstrap</strong> для адаптивных страниц, <strong>FastAPI</strong> и <strong>PyMySQL</strong> для серверной части на Python и её подключения к MySQL, <strong>Laravel и Composer</strong> для серверной части на PHP, <strong>Vite</strong> для сборки фронтенда. </td></tr>
+        <tr class="item"><td>20</td><th scope="row">Библиотеки Python для серверной части</th><td><p><strong>Flask, PyMySQL и pytest</strong>.</p><p><strong>Flask-SQLAlchemy, Flask-Migrate, python-dotenv, Flask-WTF и Flask-Limiter</strong> для моделей БД, миграций, параметров окружения, защиты форм и ограничения частоты запросов.</p></td></tr>
+        <tr class="item"><td>21</td><th scope="row">Комплект для сборки и запуска без интернета</th><td>В общей папке — <strong><code>requirements.txt</code> и папка <code>wheels</code> с пакетами Python 3.12 x64 и их зависимостями, локальный кэш npm, зависимости Composer в папке <code>vendor</code>, локальные файлы CSS, JavaScript и Swagger UI</strong>.</td></tr>
+      </tbody>
+      <tbody aria-labelledby="submission">
+        <tr class="category"><th id="submission" colspan="3" scope="rowgroup">База данных и сдача проекта</th></tr>
+        <tr class="item"><td>22</td><th scope="row">Администрирование БД и построение ER-диаграммы</th><td><strong>DBeaver Community</strong> для работы с БД и SQL-запросами. <strong>MySQL Workbench</strong> для построения ER-диаграммы на основе схемы БД и сохранения её в папке проекта. <a href="https://dev.mysql.com/doc/workbench/en/wb-data-modeling.html">Документация MySQL Workbench</a></td></tr>
+        <tr class="item"><td>23</td><th scope="row">Контроль версий и сдача проекта</th><td><strong>Git for Windows</strong> на рабочих местах и <strong>GitLab Self-Managed</strong> в локальной сети для индивидуальных репозиториев участников. По заданию требуется сделать коммиты в начале и в конце работы.</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
+

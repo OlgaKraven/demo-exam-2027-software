@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Перечень ПО · КИМ 09.02.07-6-2027</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172335;
+      --muted: #46586a;
+      --line: #cbd5df;
+      --accent: #214f70;
+      --surface: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #eef2f6;
+      font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 48px 32px 56px;
+      background: var(--surface);
+      min-height: 100vh;
+    }
+
+    header { margin-bottom: 30px; }
+
+    .program {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(1.7rem, 3.2vw, 2.45rem);
+      line-height: 1.15;
+    }
+
+    .exam { margin: 9px 0 0; color: var(--muted); }
+
+    .conditions {
+      margin: 20px 0 0;
+      padding: 12px 16px;
+      border-left: 4px solid var(--accent);
+      background: #edf5fa;
+    }
+
+    .conditions p { margin: 0; }
+    .conditions p + p { margin-top: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--line);
+      table-layout: fixed;
+    }
+
+    caption {
+      padding: 0 0 10px;
+      text-align: left;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .number { width: 3.25rem; }
+    .purpose { width: 31%; }
+
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      overflow-wrap: anywhere;
+    }
+
+    thead th { color: #fff; background: #244962; }
+    thead th:first-child, .item td:first-child { text-align: center; }
+
+    .category th {
+      padding-top: 8px;
+      padding-bottom: 8px;
+      color: #244962;
+      background: #eaf1f6;
+    }
+
+    .item th { font-weight: 650; }
+    .item td p { margin: 0; }
+    .item td p + p { margin-top: 6px; }
+
+    code {
+      color: #23384d;
+      font-size: 0.92em;
+      overflow-wrap: anywhere;
+    }
+
+    a { color: #155481; text-underline-offset: 0.15em; }
+
+
+    @media (max-width: 600px) {
+      main { padding: 26px 12px 36px; }
+      table { font-size: 0.9rem; }
+      .number { width: 2rem; }
+      .purpose { width: 34%; }
+      th, td { padding: 8px 6px; }
+    }
+
+    @media print {
+      @page { margin: 14mm; }
+
+      body { background: #fff; font-size: 10pt; }
+      main { padding: 0; max-width: none; }
+      header { margin-bottom: 16px; }
+      h1 { font-size: 19pt; }
+      thead { display: table-header-group; }
+      tr { break-inside: avoid; }
+      .category { break-after: avoid; }
+      th, td { padding: 5px 8px; }
+      thead th, .category th { color: var(--ink); background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="program">09.02.07 «Информационные системы и программирование»</p>
+      <h1>Специалист по тестированию в области информационных технологий</h1>
+      <p class="exam">КИМ 09.02.07-6-2027</p>
+      <div class="conditions">
+        <p><strong>Формат работы — только удалённые рабочие столы.</strong> Программы запускаются в сеансе RDP. Серверы БД и Git доступны из этого сеанса.</p>
+        <p>Одна учебная группа. Дата выпуска пока неизвестна.</p>
+      </div>
+    </header>
+
+    <table>
+      <caption>Перечень программного обеспечения</caption>
+      <colgroup><col class="number"><col class="purpose"><col></colgroup>
+      <thead>
+        <tr><th scope="col">№</th><th scope="col">Назначение ПО</th><th scope="col">Предлагаемые программы и компоненты</th></tr>
+      </thead>
+      <tbody aria-labelledby="general">
+        <tr class="category"><th id="general" colspan="3" scope="rowgroup">ОС, документы и диаграммы</th></tr>
+        <tr class="item"><td>1</td><th scope="row">Операционная система</th><td><strong>Windows 11 Pro</strong> на удалённом рабочем столе</td></tr>
+        <tr class="item"><td>2</td><th scope="row">Просмотр PDF</th><td><strong>Microsoft Edge</strong> со встроенным просмотрщиком PDF</td></tr>
+        <tr class="item"><td>3</td><th scope="row">Архивация</th><td><strong>7-Zip</strong></td></tr>
+        <tr class="item"><td>4</td><th scope="row">Офисная работа</th><td><strong>Microsoft Office — Word и Excel</strong> для оформления тест-кейсов и руководства пользователя</td></tr>
+        <tr class="item"><td>5</td><th scope="row">Построение диаграмм и блок-схем</th><td><strong>Microsoft Visio Professional и draw.io Desktop</strong> для UML, блок-схем и ER-диаграммы, которую нужно сохранить в PDF</td></tr>
+      </tbody>
+      <tbody aria-labelledby="testing">
+        <tr class="category"><th id="testing" colspan="3" scope="rowgroup">Разработка и тестирование</th></tr>
+        <tr class="item"><td>6</td><th scope="row">Веб-браузер</th><td><strong>Microsoft Edge</strong> для ручных и автоматизированных браузерных тестов</td></tr>
+        <tr class="item">
+          <td>7</td>
+          <th scope="row">Среды разработки и библиотеки</th>
+          <td>
+            <p><strong>Python 3</strong> — Visual Studio Code, расширение Python, <code>pip</code>, <code>venv</code>, pytest и Selenium 4. Python нужен для заданий 3–4, в которых используется <code>test_script.py</code>. Встроенные модули <strong><code>argparse</code> и <code>logging</code></strong> — для параметров командной строки и записи <code>test_log.txt</code>.</p>
+            <p><strong>C#</strong> — Visual Studio, .NET SDK, <strong>NUnit, NUnit3TestAdapter и Microsoft.NET.Test.Sdk</strong> для написания, обнаружения и запуска модульных тестов в задании 1.</p>
+            <p><strong>Microsoft Edge WebDriver</strong> — драйвер, совместимый с установленной версией Edge. Selenium используется для ожидания динамически загружаемых элементов и сохранения снимков экрана при сбое. <strong>PowerShell</strong> — запуск скрипта с параметрами. <a href="https://learn.microsoft.com/en-us/microsoft-edge/webdriver-chromium/">Документация Edge WebDriver</a></p>
+          </td>
+        </tr>
+      </tbody>
+      <tbody aria-labelledby="data">
+        <tr class="category"><th id="data" colspan="3" scope="rowgroup">Базы данных</th></tr>
+        <tr class="item"><td>8</td><th scope="row">Системы управления базами данных</th><td><strong>PostgreSQL и MySQL Community Server</strong>. База создаётся на предоставленном экзаменационном сервере.</td></tr>
+        <tr class="item">
+          <td>9</td>
+          <th scope="row">Управление инфраструктурой SQL</th>
+          <td>
+            <p><strong>DBeaver Community и MySQL Workbench</strong> для работы с таблицами, процедурой валидации и триггером журналирования.</p>
+            <p><strong><code>pg_dump</code> и <code>mysqldump</code></strong> для резервного копирования PostgreSQL и MySQL соответственно.</p>
+          </td>
+        </tr>
+      </tbody>
+      <tbody aria-labelledby="files">
+        <tr class="category"><th id="files" colspan="3" scope="rowgroup">Файлы и контроль версий</th></tr>
+        <tr class="item"><td>10</td><th scope="row">Текстовый редактор</th><td><strong>Visual Studio Code</strong> для SQL-скриптов, <code>requirements.txt</code>, журналов, отчёта и инструкции по запуску</td></tr>
+        <tr class="item"><td>11</td><th scope="row">Работа с системой контроля версий</th><td><strong>Git for Windows</strong> на удалённом рабочем столе и локальный сервер <strong>GitLab Self-Managed</strong></td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
+
